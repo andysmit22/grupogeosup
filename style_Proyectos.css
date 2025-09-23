@@ -1,0 +1,77 @@
+/* ==========================
+   BREADCRUMB SECTION
+========================== */
+
+.breadcrumb-section {
+    margin-top: px;
+    position: relative;
+    background: url("imagenes/plano_ing.jpg") center/cover no-repeat;
+    padding: 180px 8%;
+    color: #fff;
+    text-align: left;
+    overflow: hidden;
+}
+
+.breadcrumb-section .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+}
+
+.breadcrumb-content {
+    position: relative;
+    z-index: 2;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.breadcrumb-content h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    animation: fadeDown 1s ease;
+}
+
+.breadcrumb-nav {
+    font-size: 1rem;
+    color: #ddd;
+}
+
+.breadcrumb-nav a {
+    color: #f1f1f1;
+    transition: color 0.3s ease;
+}
+
+.breadcrumb-nav a:hover {
+    color: #ff6600;
+}
+
+.breadcrumb-nav .current {
+    color: #ff9900;
+    font-weight: 600;
+}
+
+.breadcrumb-content {
+    opacity: 0;
+    transform: translateY(-20px);
+    transition: all 0.8s ease;
+}
+
+.breadcrumb-content.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* Animación */
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grupo Geosup</title>
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Fuentes modernas -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Tus estilos -->
+    <link rel="stylesheet" href="style_redes_sociales.css">
+    <link rel="stylesheet" href="style_Proyectos.css">
+    <link rel="stylesheet" href="Styles.css">
+    <script src="script.js" defer></script>
+    <script src="script_sesiones.js"></script>
+</head>
+<style>
+    /* ========================
+       ESTILOS GENERALES
+    ======================== */
+    
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f8f8f8;
+        color: #333;
+    }
+    
+    section.contacto {
+        padding: 50px 10%;
+        background: #fff;
+    }
+    
+    .info-contacto {
+        display: flex;
+        justify-content: space-between;
+        text-align: left;
+        margin-bottom: 50px;
+        flex-wrap: wrap;
+    }
+    
+    .info-box {
+        flex: 1;
+        margin: 10px;
+        min-width: 250px;
+    }
+    
+    .info-box h3 {
+        margin-bottom: 10px;
+        position: relative;
+    }
+    
+    .info-box h3::after {
+        content: "";
+        position: absolute;
+        bottom: -5px;
+        left: 0;
+        width: 40px;
+        height: 3px;
+        background: #1aff06;
+    }
+    /* ========================
+       FORMULARIO
+    ======================== */
+    
+    .form-mapa {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        align-items: flex-start;
+    }
+    
+    form {
+        flex: 1;
+        min-width: 320px;
+    }
+    
+    form p {
+        margin-bottom: 20px;
+    }
+    
+    form input {
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 14px;
+    }
+    
+    form button {
+        width: 100%;
+        padding: 14px;
+        background: #d4a017;
+        color: #fff;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    
+    form button:hover {
+        background: #b8860b;
+    }
+    /* ========================
+       MAPA
+    ======================== */
+    
+    .mapa {
+        flex: 1;
+        min-width: 320px;
+        height: 400px;
+        border-radius: 10px;
+        overflow: hidden;
+    }
+    
+    iframe {
+        width: 100%;
+        height: 100%;
+        border: 0;
+    }
+    /* ========================
+       RESPONSIVE
+    ======================== */
+    
+    @media (max-width: 768px) {
+        .info-contacto {
+            flex-direction: column;
+        }
+        .form-mapa {
+            flex-direction: column;
+        }
+    }
+    /* ========================
+       SECCIÓN CONVENIOS
+    ======================== */
+    
+    .btn_centro {
+        background-color: #d49e17;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 40px 0;
+    }
+    
+    .social-box {
+        background: #3b3c3b;
+        border-radius: 12px;
+        padding: 30px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        text-align: center;
+        max-width: 700px;
+    }
+    
+    .social-box h2 {
+        font-size: 20px;
+        margin-bottom: 20px;
+        color: #ffffff;
+    }
+    
+    .social-icons {
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+        margin-bottom: 15px;
+    }
+    
+    .social-icons a img {
+        width: 70px;
+        height: 70px;
+        transition: transform 0.3s ease, filter 0.3s ease;
+    }
+    
+    .social-icons a img:hover {
+        transform: scale(1.2);
+        filter: brightness(1.2);
+    }
+    
+    .cta {
+        font-size: 16px;
+        font-weight: bold;
+        color: #fffffe;
+    }
+</style>
+
+<body>
+    <!--======================== Iconos flotantes ===========================-->
+    <div class="social-floating">
+        <a href="https://www.facebook.com/share/1688y4Cxyn/" target="_blank" class="social-icon">
+            <img src="imagenes/icons8-facebook-48.png" alt="Facebook">
+        </a>
+        <a href="https://www.tiktok.com/@grupogeosup?_t=ZS-8zSj7WqwrlR&_r=1" target="_blank" class="social-icon">
+            <img src="imagenes/icons8-tik-tok-48.png" alt="TikTok">
+        </a>
+        <a href="https://wa.me/965470491" target="_blank" class="social-icon">
+            <img src="imagenes/icons8-whatsapp-48.png" alt="WhatsApp">
+        </a>
+    </div>
+    <!--======================== FIN Iconos flotantes ===========================-->
+
+    <!--======================== HEADER ===========================-->
+    <header>
+        <div class="logo">
+            <img src="./imagenes/logo geosup1a.jpg" alt="Logo">
+        </div>
+
+        <nav id="menu">
+            <a href="index.html">Inicio</a>
+            <a href="Te_ofrecemos.html">Te Ofrecemos</a>
+            <a href="Proyectos.html">Proyectos</a>
+            <a href="Nosotros.html">Nosotros</a>
+            <a href="Convenios.html">Convenios</a>
+            <a href="Contactos.html">Contactos</a>
+            <a href="#login" class="btn-login">Iniciar Sesión</a>
+        </nav>
+
+        <!-- ICONO HAMBURGUESA -->
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+    <!--======================== FIN HEADER ===========================-->
+    <!--======================== INICIO MAIN PORTADA ===========================-->
+    <section class="breadcrumb-section">
+        <div class="overlay"></div>
+        <div class="breadcrumb-content">
+            <h1>CONTACTANOS </h1>
+            <nav class="breadcrumb-nav">
+                <a href="index.html">Inicio</a> >
+                <a href="proyectos.html">Proyectos</a> >
+                <a href="Te_ofrecemos.html">servicios</a> >
+                <span class="current">CONTACTO </span>
+            </nav>
+        </div>
+    </section>
+    <!--======================== FIN MAIN PORTADA ===========================-->
+
+
+    <section class="contacto">
+        <!-- Datos de contacto -->
+        <div class="info-contacto">
+            <div class="info-box">
+                <h3>Dirección</h3>
+                <p><br>Calle Chachapoyas cuadra 1 – Chachapoyas - Amzonas</p>
+            </div>
+            <div class="info-box">
+                <h3>Teléfono y Correo</h3>
+                <p> 994 814 450<br> informes@mausaa.com.pe
+                </p>
+            </div>
+            <div class="info-box">
+                <h3>Horario</h3>
+                <p>Lunes a viernes<br>De 8 a.m – 6 p.m</p>
+            </div>
+        </div>
+         
+        <!-- Formulario y Mapa -->
+        <div class="form-mapa">
+            <form id="formularioContacto">
+                <h2>Cotiza tu proyecto</h2>
+                <p>Llene el formulario y nos pondremos en contacto con usted.</p>
+
+                <input type="text" id="razon" placeholder="Razón Social*" required>
+                <input type="text" id="ruc" placeholder="Número de RUC*" required>
+                <input type="text" id="nombre" placeholder="Nombre y Apellido*" required>
+                <input type="tel" id="telefono" placeholder="Número telefónico*" required>
+                <input type="email" id="email" placeholder="Email*" required>
+
+                <button type="submit">Enviar</button>
+            </form>
+
+            <div class="mapa">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m8!1m3!1d214.96520288269997!2d-77.86512978070446!3d-6.236711331288462!3m2!1i1024!2i768!4f13.1!4m6!3e6!4m0!4m3!3m2!1d-6.236769990643579!2d-77.86505601995398!5e1!3m2!1ses!2spe!4v1757967593054!5m2!1ses!2spe"
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe> </div>
+        </div>
+    </section>
+
+    <!-- ================== SECCIÓN REDES ================== -->
+    <section class="btn_centro">
+        <div class="social-box">
+            <h2>Síguenos en nuestras redes</h2>
+            <div class="social-icons">
+                <a href="https://wa.me/965470491" target="_blank">
+                    <img src="imagenes/icons8-whatsapp-48.png" alt="WhatsApp">
+                </a>
+                <a href="https://www.facebook.com/share/1688y4Cxyn/" target="_blank">
+                    <img src="imagenes/icons8-facebook-48.png" alt="Facebook">
+                </a>
+                <a href="https://www.tiktok.com/@grupogeosup?_t=ZS-8zSj7WqwrlR&_r=1" target="_blank">
+                    <img src="imagenes/icons8-tik-tok-48.png" alt="TikTok">
+                </a>
+            </div>
+            <p class="cta">👉 Presiona aquí para interactuar</p>
+        </div>
+    </section>
+    <!-- ================== FIN SECCIÓN REDES ================== -->
+
+    <section id="convenios">
+        <h2>Convenios</h2>
+        <div class="convenios">
+            <img src="./imagenes/fotogeosup.jpg" alt="Convenio 1">
+            <img src="./imagenes/fotogeosup.jpg" alt="Convenio 2">
+            <img src="./imagenes/fotogeosup.jpg" alt="Convenio 3">
+        </div>
+    </section>
+    <!-- ==============================  FOOTER  ============================== -->
+
+    <!-- ==============================  FOOTER  ============================== -->
+    <footer id="contacto">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3 class="title_footer">Contacto</h3>
+                <ul>
+                    <li>📍 Dirección: Calle Chachapoyas, AMAZONAS , Cuadra 1</li>
+                    <li>📞 Teléfono: +51 994 814 450</li>
+                    <li>✉️ Email: contacto@geosup.com</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Enlaces rápidos</h3>
+                <ul>
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="Nosotros.html">Nosotros</a></li>
+                    <li><a href="Proyectos.html">Proyectos</a></li>
+                    <li><a href="Novedades.html">Novedades</a></li>
+                    <li><a href="convenios.html">Convenios</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Síguenos</h3>
+                <ul>
+                    <li><a href="https://www.facebook.com/share/1688y4Cxyn/">Facebook</a></li>
+                    <li><a href="https://wa.me/965470491">WhatsApp</a></li>
+                    <li><a href="https://www.tiktok.com/@grupogeosup?_t=ZS-8zSj7WqwrlR&_r=1">TikTok</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section mapa">
+                <h3>Ubicación</h3>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m8!1m3!1d214.96520288269997!2d-77.86512978070446!3d-6.236711331288462!3m2!1i1024!2i768!4f13.1!4m6!3e6!4m0!4m3!3m2!1d-6.236769990643579!2d-77.86505601995398!5e1!3m2!1ses!2spe!4v1757967593054!5m2!1ses!2spe"
+                    width="250" height="180" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+           
+                </div>
+        </div>
+        <p class="copy">&copy; 2025 Grupo Geosup - Todos los derechos reservados</p>
+    </footer>
+
+
+    <script>
+        // ========================
+        // VALIDACIÓN BÁSICA FORM
+        // ========================
+        document.getElementById("formularioContacto").addEventListener("submit", function(e) {
+            e.preventDefault();
+
+            let razon = document.getElementById("razon").value.trim();
+            let ruc = document.getElementById("ruc").value.trim();
+            let nombre = document.getElementById("nombre").value.trim();
+            let telefono = document.getElementById("telefono").value.trim();
+            let email = document.getElementById("email").value.trim();
+
+            if (!razon || !ruc || !nombre || !telefono || !email) {
+                alert("Por favor complete todos los campos obligatorios.");
+                return;
+            }
+
+            alert("✅ Formulario enviado correctamente. Pronto nos pondremos en contacto.");
+            this.reset();
+        });
+    </script>
+
+
+</body>
+
+</html>

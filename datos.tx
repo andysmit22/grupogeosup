@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRUPO GEOSUP</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="./imagenes/">
+</head>
+<style>
+    body {
+        background-color: rgb(179, 182, 162);
+    }
+    
+    header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 30px;
+        background-color: #f9f6f6;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    }
+    
+    .logo {
+        display: flex;
+        align-items: center;
+    }
+    
+    .logo img {
+        height: 50px;
+        margin-right: 10px;
+    }
+    
+    nav a {
+        margin: 0 15px;
+        text-decoration: none;
+        color: #333;
+        font-weight: 500;
+        font-size: 1.1em;
+    }
+    
+    nav a:hover {
+        color: #0078d7;
+    }
+    
+    main.hero-section {
+        min-height: 70vh;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: leftt;
+        background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('./imagenes/wed-048.jpg') center/cover no-repeat;
+        color: #fff;
+        text-align: left;
+        padding: 60px 20px 40px 20px;
+        position: relative;
+    }
+    
+    .hero-title {
+        font-size: 3em;
+        font-weight: bold;
+        margin-bottom: 20px;
+        letter-spacing: 2px;
+    }
+    
+    .hero-title .white {
+        color: #fff;
+    }
+    
+    .hero-title .black {
+        color: #111;
+        background: rgba(255, 255, 255, 0.8);
+        padding: 0 10px;
+        border-radius: 6px;
+        margin-left: 8px;
+    }
+    
+    .hero-desc {
+        font-size: 1.2em;
+        margin-bottom: 30px;
+        color: #f1f1f1;
+        max-width: 600px;
+    }
+    
+    .hero-btn {
+        background: #d36232;
+        color: #fff;
+        border: none;
+        padding: 15px 40px;
+        font-size: 1.1em;
+        border-radius: 30px;
+        cursor: pointer;
+        font-weight: bold;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+        transition: background 0.2s;
+        align-self: flex-start;
+    }
+    /* ...SECCIONES... */
+    
+    .info-section {
+        width: 100%;
+        min-height: 70vh;
+        background: #f5f5f5;
+        padding: 60px 0;
+        display: flex;
+        align-items: center;
+    }
+    
+    .info-container {
+        display: flex;
+        max-width: 1100px;
+        margin: 0 auto;
+        align-items: center;
+        gap: 40px;
+        flex-wrap: wrap;
+        padding: 0 20px;
+        width: 100%;
+        min-height: 70vh;
+    }
+    
+    .info-image img {
+        width: 480px;
+        max-width: 100%;
+        border-radius: 16px;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.10);
+        display: block;
+        object-fit: cover;
+    }
+    
+    .info-icons {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        flex: 1;
+    }
+    
+    .icon-box {
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+        padding: 24px 28px;
+        display: flex;
+        align-items: flex-start;
+        gap: 18px;
+    }
+    
+    .icon {
+        font-size: 2.2em;
+        margin-right: 12px;
+        flex-shrink: 0;
+    }
+    
+    .icon-box h3 {
+        margin: 0 0 8px 0;
+        font-size: 1.2em;
+        color: #222;
+    }
+    
+    .icon-box p {
+        margin: 0;
+        color: #555;
+        font-size: 1em;
+    }
+</style>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="./imagenes/fotogeosup.jpg" alt="GEOSUP Logo">
+            <span></span>
+        </div>
+        <nav>
+            <a href="#home">Inicio</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contaco</a>
+            <a href="#login">Login</a>
+            <button>Más</button>
+        </nav>
+    </header>
+
+    <main class="hero-section">
+        <h1 class="hero-title">
+            <span class="white">Ingeniería</span>
+            <span class="black">Chachapoyas</span>
+        </h1>
+        <p class="hero-desc">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse euismod, urna eu tincidunt consectetur, nisi nisl aliquam enim, nec facilisis enim urna eu erat.
+        </p>
+        <button class="hero-btn">Quiero saber más</button>
+    </main>
+    <section class="info-section">
+        <div class="info-container">
+            <div class="info-image">
+                <img src="./imagenes/wed-048.jpg" alt="Obra de ingeniería">
+            </div>
+            <div class="info-icons">
+                <div class="icon-box">
+                    <span class="icon">🏗️</span>
+                    <h3>Construcción</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam vitae.</p>
+                </div>
+                <div class="icon-box">
+                    <span class="icon">🛠️</span>
+                    <h3>Mantenimiento</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam vitae.</p>
+                </div>
+                <div class="icon-box">
+                    <span class="icon">📐</span>
+                    <h3>Diseño</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam vitae.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>
+------- parte 1
+
+
+
+
+parte del proyetos
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Proyectos</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Iconos FontAwesome -->
+    <script src="https://kit.fontawesome.com/yourcode.js" crossorigin="anonymous"></script>
+</head>
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f8f9fa;
+        color: #333;
+    }
+    /* ================= Sección de Imágenes ================= */
+    
+    .proyectos_proyec {
+        padding: 60px 20px;
+        text-align: center;
+        background: linear-gradient(135deg, #e6f7ec, #fff8f2);
+    }
+    
+    .titulo_proyec {
+        font-size: 2.5rem;
+        color: #2e7d32;
+        margin-bottom: 20px;
+    }
+    
+    .iconos_proyec {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        font-size: 2rem;
+        color: #ff6f00;
+        margin-bottom: 40px;
+    }
+    
+    .iconos_proyec i {
+        transition: transform 0.3s, color 0.3s;
+    }
+    
+    .iconos_proyec i:hover {
+        transform: scale(1.2);
+        color: #2e7d32;
+    }
+    
+    .galeria_proyec {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+        padding: 0 10px;
+    }
+    
+    .card_proyec {
+        background: #fff;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s;
+    }
+    
+    .card_proyec:hover {
+        transform: translateY(-5px);
+    }
+    
+    .card_proyec img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        cursor: pointer;
+    }
+    
+    .card_proyec h3 {
+        margin: 15px 0 5px;
+        color: #2e7d32;
+    }
+    
+    .card_proyec p {
+        margin: 0 15px 20px;
+        color: #666;
+        font-size: 0.95rem;
+    }
+    /* Modal Imágenes */
+    
+    .modal_proyec {
+        display: none;
+        position: fixed;
+        z-index: 1000;
+        padding-top: 60px;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.8);
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .modal_img_proyec {
+        max-width: 90%;
+        max-height: 80vh;
+        border-radius: 10px;
+        box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+    }
+    
+    .cerrar_proyec {
+        position: absolute;
+        top: 20px;
+        right: 35px;
+        font-size: 2rem;
+        color: #fff;
+        cursor: pointer;
+    }
+    
+    .botones_modal_proyec {
+        margin-top: 20px;
+        text-align: center;
+    }
+    
+    .botones_modal_proyec a {
+        padding: 10px 20px;
+        background: #2e7d32;
+        color: #fff;
+        border-radius: 8px;
+        text-decoration: none;
+        margin: 0 10px;
+        transition: background 0.3s;
+    }
+    
+    .botones_modal_proyec a:hover {
+        background: #ff6f00;
+    }
+    /* ================= Sección de PDFs ================= */
+    
+    .proyectos_pdf_proyec {
+        padding: 60px 20px;
+        text-align: center;
+        background: linear-gradient(135deg, #fff8f2, #e6f7ec);
+    }
+    
+    .galeria_pdf_proyec {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+        padding: 0 10px;
+    }
+    
+    .card_pdf_proyec {
+        background: #fff;
+        border-radius: 15px;
+        padding: 20px;
+        text-align: center;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s;
+    }
+    
+    .card_pdf_proyec:hover {
+        transform: translateY(-5px);
+    }
+    
+    .card_pdf_proyec i {
+        font-size: 3rem;
+        color: #ff6f00;
+        margin-bottom: 15px;
+    }
+    
+    .card_pdf_proyec h3 {
+        color: #2e7d32;
+        margin-bottom: 10px;
+    }
+    
+    .card_pdf_proyec p {
+        font-size: 0.95rem;
+        color: #555;
+        margin-bottom: 15px;
+    }
+    
+    .card_pdf_proyec button {
+        padding: 10px 18px;
+        background: #2e7d32;
+        border: none;
+        color: #fff;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+    
+    .card_pdf_proyec button:hover {
+        background: #ff6f00;
+    }
+    /* Modal PDF */
+    
+    .modal_pdf_proyec {
+        display: none;
+        position: fixed;
+        z-index: 1000;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.85);
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        padding: 20px;
+    }
+    
+    .modal_pdf_frame {
+        width: 90%;
+        height: 80vh;
+        border-radius: 10px;
+        background: #fff;
+    }
+    
+    .modal_pdf_proyec .cerrar_proyec {
+        position: absolute;
+        top: 20px;
+        right: 35px;
+        font-size: 2rem;
+        color: #fff;
+        cursor: pointer;
+    }
+    /* ================= Responsivo ================= */
+    
+    @media (max-width: 600px) {
+        .titulo_proyec {
+            font-size: 2rem;
+        }
+        .iconos_proyec {
+            gap: 15px;
+            font-size: 1.5rem;
+        }
+    }
+</style>
+
+<body>
+
+    <!-- ================= Sección Proyectos con Imágenes ================= -->
+    <section class="proyectos_proyec">
+        <div class="container_proyec">
+            <h2 class="titulo_proyec">Nuestros Proyectos</h2>
+            <div class="iconos_proyec">
+                <i class="fas fa-building"></i>
+                <i class="fas fa-drafting-compass"></i>
+                <i class="fas fa-cogs"></i>
+            </div>
+        </div>
+
+        <div class="galeria_proyec">
+            <div class="card_proyec">
+                <img src="imagenes/proyecto1.jpg" alt="Proyecto 1">
+                <h3>Proyecto 1</h3>
+                <p>Descripción breve del proyecto 1.</p>
+            </div>
+            <div class="card_proyec">
+                <img src="imagenes/proyecto2.jpg" alt="Proyecto 2">
+                <h3>Proyecto 2</h3>
+                <p>Descripción breve del proyecto 2.</p>
+            </div>
+            <div class="card_proyec">
+                <img src="imagenes/proyecto3.jpg" alt="Proyecto 3">
+                <h3>Proyecto 3</h3>
+                <p>Descripción breve del proyecto 3.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal para imágenes -->
+    <div class="modal_proyec" id="modalProyec">
+        <span class="cerrar_proyec">&times;</span>
+        <img class="modal_img_proyec" id="modalImg">
+        <div class="botones_modal_proyec">
+            <a id="descargarBtn" download>Descargar</a>
+        </div>
+    </div>
+
+
+
+
+    <!-- ================= Sección Proyectos en PDF ================= -->
+    <section class="proyectos_pdf_proyec">
+        <div class="container_proyec">
+            <h2 class="titulo_proyec">Proyectos en PDF</h2>
+            <div class="iconos_proyec">
+                <i class="fas fa-file-pdf"></i>
+                <i class="fas fa-clipboard-list"></i>
+                <i class="fas fa-folder-open"></i>
+            </div>
+        </div>
+
+        <div class="galeria_pdf_proyec">
+            <div class="card_pdf_proyec">
+                <i class="fas fa-file-pdf"></i>
+                <h3>Proyecto PDF 1</h3>
+                <p>Estudio de suelos - Proyecto 1.</p>
+                <button class="ver_pdf" data-pdf="pdfs/proyecto1.pdf">Ver PDF</button>
+            </div>
+
+
+            <div class="galeria_pdf_proyec">
+                <div class="card_pdf_proyec">
+                    <i class="fas fa-file-pdf"></i>
+                    <h3>Proyecto PDF 1</h3>
+                    <p>Estudio de suelos - Proyecto 1.</p>
+                    <button class="ver_pdf" data-pdf="../352."></button>
+                    <button class="ver_pdf" data-pdf="pdfs/proyecto1.pdf">Ver PDF</button>
+                </div>
+
+
+
+                <div class="card_pdf_proyec">
+                    <i class="fas fa-file-pdf"></i>
+                    <h3>Proyecto PDF 2</h3>
+                    <p>Planos de ingeniería - Proyecto 2.</p>
+                    <button class="ver_pdf" data-pdf="pdfs/proyecto2.pdf">Ver PDF</button>
+                </div>
+                <div class="card_pdf_proyec">
+                    <i class="fas fa-file-pdf"></i>
+                    <h3>Proyecto PDF 3</h3>
+                    <p>Presupuesto - Proyecto 3.</p>
+                    <button class="ver_pdf" data-pdf="pdfs/proyecto3.pdf">Ver PDF</button>
+                </div>
+            </div>
+    </section>
+
+    <!-- Modal PDF -->
+    <div class="modal_pdf_proyec" id="modalPdfProyec">
+        <span class="cerrar_proyec">&times;</span>
+        <iframe id="pdfViewer" class="modal_pdf_frame" frameborder="0"></iframe>
+        <div class="botones_modal_proyec">
+            <a id="descargarPdfBtn" download>Descargar PDF</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // ---- Modal Imágenes ----
+        const modalImg = document.getElementById("modalImg");
+        const modal = document.getElementById("modalProyec");
+        const cerrarBtns = document.querySelectorAll(".cerrar_proyec");
+        const descargarBtn = document.getElementById("descargarBtn");
+
+        // Abrir modal de imagen
+        document.querySelectorAll(".card_proyec img").forEach(img => {
+            img.addEventListener("click", () => {
+                modal.style.display = "flex";
+                modalImg.src = img.src;
+                descargarBtn.href = img.src;
+            });
+        });
+
+        // ---- Modal PDFs ----
+        const modalPdf = document.getElementById("modalPdfProyec");
+        const pdfViewer = document.getElementById("pdfViewer");
+        const descargarPdfBtn = document.getElementById("descargarPdfBtn");
+
+        // Abrir modal de PDF
+        document.querySelectorAll(".ver_pdf").forEach(btn => {
+            btn.addEventListener("click", () => {
+                const pdfFile = btn.getAttribute("data-pdf");
+                modalPdf.style.display = "flex";
+                pdfViewer.src = pdfFile;
+                descargarPdfBtn.href = pdfFile;
+            });
+        });
+
+        // ---- Cerrar modales (imágenes y PDFs) ----
+        cerrarBtns.forEach(btn => {
+            btn.onclick = function() {
+                modal.style.display = "none";
+                modalPdf.style.display = "none";
+                pdfViewer.src = "";
+            };
+        });
+
+        // Cerrar modal si se hace clic fuera del contenido
+        window.onclick = function(e) {
+            if (e.target === modal) {
+                modal.style.display = "none";
+            }
+            if (e.target === modalPdf) {
+                modalPdf.style.display = "none";
+                pdfViewer.src = "";
+            }
+        };
+    </script>
+</body>
+
+</html>
+
+
+-----------------------------------------------------------------------
+index principal 
+------------------------------------------
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grupo Geosup</title>
+    <!-- Bootstrap primero -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Tus estilos -->
+    <link rel="stylesheet" href="style_redes_sociales.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+
+<body>
+    <!--======================== Iconos flotantes ===========================-->
+    <div class="social-floating">
+        <a href="https://www.facebook.com/share/1688y4Cxyn/" target="_blank" class="social-icon">
+            <img src="imagenes/icons8-facebook-48.png" alt="Facebook">
+        </a>
+        <a href="https://www.tiktok.com/@grupogeosup?_t=ZS-8zSj7WqwrlR&_r=1" target="_blank" class="social-icon">
+            <img src="imagenes/icons8-tik-tok-48.png" alt="TikTok">
+        </a>
+        <a href="https://wa.me/965470491" target="_blank" class="social-icon">
+            <img src="imagenes/icons8-whatsapp-48.png" alt="WhatsApp">
+        </a>
+    </div>
+    <!--======================== FIN Iconos flotantes ===========================-->
+
+    <!--======================== HEADER ===========================-->
+    <header>
+        <div class="logo">
+            <img src="./imagenes/logo geosup1a.jpg" alt="Logo">
+        </div>
+
+
+        <nav id="menu">
+            <a href="Index.html">Inicio</a>
+            <a href="Proyectos.html">Proyectos</a>
+            <a href="Nosotros.html">Nosotros</a>
+            <a href="Novedades.html">Novedades</a>
+            <a href="Convenios.html">Convenios</a>
+            <a href="Contactos.html">Contactos</a>
+            <a href="#login">Iniciar Sesión</a>
+        </nav>
+
+        <!-- ICONO HAMBURGUESA -->
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+    <!--======================== FIN HEADER ===========================-->
+
+
+    <!--======================== PORTADA PRINCIPAL ===========================-->
+
+    <main class="hero-section" id="home">
+        <h1 class="hero-title">
+            <span>CONTRUCTORA </span>
+            <span class="black">GRUPO GEOSUPO</span>
+            <span class="black2"></span>
+        </h1>
+
+        <h4 class="sub_titulo1">LABORATORIO DE SUELOS Y PAVIMENTOS</h4>
+        <p class="hero-desc">
+            En Grupo Geosup ofrecemos servicios especializados de ingeniería civil y estudios de suelos, brindando análisis detallados y soluciones técnicas confiables para garantizar la seguridad, estabilidad y eficiencia de cada proyecto de construcción e infraestructura.
+        </p>
+        <button class="hero-btn">Quiero saber más</button>
+        <img src="imagenes/logo geosup1a.jpg" alt="">
+    </main>
+
+    <!--======================== FIN PORTADA PRINCIPAL ===========================-->
+
+    <!-- ==============================  SECCIÓN NOSOTROS  ============================= -->
+    <section id="nosotros">
+        <h2>Nosotros</h2>
+        <div class="info-container">
+            <div class="info-image">
+                <img src="./imagenes/wed-048.jpg" alt="Obra de ingeniería">
+            </div>
+            <div class="info-icons">
+                <div class="icon-box">
+                    <span class="icon">🏗️</span>
+                    <div>
+                        <h3>Construcción</h3>
+                        <p>Desarrollamos proyectos de construcción civil de alta calidad y eficiencia.</p>
+                    </div>
+                </div>
+                <div class="icon-box">
+                    <span class="icon">🛠️</span>
+                    <div>
+                        <h3>Mantenimiento</h3>
+                        <p>Brindamos servicios de mantenimiento preventivo y correctivo.</p>
+                    </div>
+                </div>
+                <div class="icon-box">
+                    <span class="icon">📐</span>
+                    <div>
+                        <h3>Diseño</h3>
+                        <p>Planificación arquitectónica y estructural con innovación tecnológica.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ============================== FIN SECCION NOSOTROS  =============================== -->
+
+    <!-- ============================== SECCIÓN PUBLICIDAD  =============================== -->
+
+    <section class="publicidad-section">
+        <div class="publicidad-overlay"></div>
+        <div class="publicidad-content">
+            <div class="publicidad-info">
+                <h2 class="publicidad-title">¡Impulsa tu proyecto con Ingeniería de Calidad!</h2>
+                <p class="publicidad-desc">
+                    Ofrecemos estudios de suelos, diseño estructural, supervisión de obras y asesoría técnica. Soluciones confiables para tu construcción.
+                </p>
+                <ul class="publicidad-list">
+                    <li>✔️ Estudios Geotécnicos</li>
+                    <li>✔️ Diseño y Cálculo Estructural</li>
+                    <li>✔️ Supervisión de Obras</li>
+                    <li>✔️ Asesoría Técnica</li>
+                </ul>
+                <a href="Contactos.html" class="publicidad-btn">Solicita tu cotización</a>
+            </div>
+            <div class="publicidad-fotos">
+                <img src="imagenes//topografia-valencia-min.jpg" alt="Ingeniería 1">
+                <img src="imagenes/portada_prin2.jpg" alt="Ingeniería 2">
+                <img src="imagenes/portada_proyecto.jpg" alt="Ingeniería 3">
+                <img src="imagenes/portada_proyecto.jpg" alt="Ingeniería 4">
+            </div>
+        </div>
+    </section>
+    <!-- ============================== FIN SECCIÓN PUBLICIDAD  =============================== -->
+
+    <!-- ==============================   SECCIÓN PROYECTOS  ============================== -->
+    <section class="section-proyectos" id="proyectos">
+        <div class="container">
+            <h2 class="section-title">Proyectos</h2>
+            <p class="section-desc">
+                Algunos de nuestros proyectos de infraestructura y construcción que reflejan nuestro compromiso con la calidad.
+            </p>
+
+            <!-- Carrusel de proyectos -->
+            <div class="proyectos-carousel">
+                <div class="proyecto-card">
+                    <a href="Proyectos.html">
+                        <img src="imagenes/wed-048.jpg" alt="Proyecto 1">
+                    </a>
+                    <div class="proyecto-info">
+                        <h3>Proyecto 1</h3>
+                        <p>Descripción breve del proyecto 1, destacando su calidad y diseño.</p>
+                    </div>
+                </div>
+                <div class="proyecto-card">
+                    <img src="imagenes/foto_simple.jpg" alt="Proyecto 2">
+                    <div class="proyecto-info">
+                        <h3>Proyecto 2</h3>
+                        <p>Descripción breve del proyecto 2, mostrando nuestra innovación y compromiso.</p>
+                    </div>
+                </div>
+                <div class="proyecto-card">
+                    <img src="imagenes/foto_simple.jpg" alt="Proyecto 3">
+                    <div class="proyecto-info">
+                        <h3>Proyecto 3</h3>
+                        <p>Descripción breve del proyecto 3, reflejando calidad y profesionalismo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==============================  FIN SECCIÓN PROYECTOS  ============================== -->
+    <!-- ==============================  SECCIÓN NOVEDADES  ============================== -->
+    <section class="section-novedades" id="novedades">
+        <h2>Novedades</h2>
+        <p class="novedades-intro">
+            Mantente informado sobre nuestras últimas obras, avances y noticias.
+        </p>
+
+        <div class="novedades-container">
+            <div class="novedad-card">
+                <img src="imagenes/wed-048.jpg" alt="Estudio de Suelo">
+                <div class="novedad-info">
+                    <h3>Estudio de suelo en Chachapoyas</h3>
+                    <p>Finalizamos el estudio geotécnico para la construcción del puente central, asegurando estabilidad y seguridad.</p>
+                    <span class="fecha">01 Septiembre 2025</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================
+       SECCIÓN CONVENIOS
+  ============================== -->
+    <section id="convenios">
+        <h2>Convenios</h2>
+        <div class="convenios">
+            <img src="./imagenes/fotogeosup.jpg" alt="Convenio 1">
+            <img src="./imagenes/fotogeosup.jpg" alt="Convenio 2">
+            <img src="./imagenes/fotogeosup.jpg" alt="Convenio 3">
+        </div>
+    </section>
+
+    <!-- ==============================  FOOTER  ============================== -->
+    <footer id="contacto">
+        <div class="footer-container">
+
+            <!-- Contacto -->
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <ul>
+                    <li>📍 Dirección: Calle Chachapoyas, AMAZONAS , Cuadra 1 </li>
+                    <li>📞 Teléfono: +51 999 999 999</li>
+                    <li>✉️ Email: contacto@geosup.com</li>
+                </ul>
+            </div>
+
+            <!-- Enlaces rápidos -->
+            <div class="footer-section">
+                <h3>Enlaces rápidos</h3>
+                <ul>
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="Nosotros.html">Nosotros</a></li>
+                    <li><a href="Proyectos.html">Proyectos</a></li>
+                    <li><a href="Novedades.html">Novedades</a></li>
+                    <li><a href="convenios.html">Convenios</a></li>
+                </ul>
+            </div>
+
+            <!-- Redes sociales -->
+            <div class="footer-section">
+                <h3>Síguenos</h3>
+                <ul>
+                    <li><a href="https://www.facebook.com/share/1688y4Cxyn/">Facebook</a></li>
+                    <li><a href="https://wa.me/965470491">WhatsApp</a></li>
+                    <li><a href="https://www.tiktok.com/@grupogeosup?_t=ZS-8zSj7WqwrlR&_r=1">Ttik-Tok-48</a></li>
+                </ul>
+            </div>
+
+
+            <!-- Ubicación (Google Maps) -->
+            <div class="footer-section mapa">
+                <h3>Ubicación</h3>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31877.00243505065!2d-77.8701!3d-6.2315!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91a06cd7ad2f87cf%3A0x4a2a01b7e5f0!2sChachapoyas%2C%20Per%C3%BA!5e0!3m2!1ses-419!2spe!4v1692100000000!5m2!1ses-419!2spe"
+                    width="250" height="180" style="border:0;" allowfullscreen="" loading="lazy">
+      </iframe>
+            </div>
+
+        </div>
+
+        <p class="copy">&copy; 2025 Grupo Geosup - Todos los derechos reservados</p>
+    </footer>
+    <!-- ============================== FIN  FOOTER  ============================== -->
+
+
+    <!-- ==============================
+       SCRIPT MENU
+  ============================== -->
+    <script>
+        let index = 0;
+        const slides = document.querySelectorAll(".carousel-slide");
+        const showSlide = (n) => {
+            slides.forEach((s, i) => {
+                s.style.display = i === n ? "block" : "none";
+            });
+        };
+        document.getElementById("prev").addEventListener("click", () => {
+            index = (index - 1 + slides.length) % slides.length;
+            showSlide(index);
+        });
+        document.getElementById("next").addEventListener("click", () => {
+            index = (index + 1) % slides.length;
+            showSlide(index);
+        });
+        showSlide(index);
+
+        // ---- paerde de la publicidad ----
+        document.addEventListener('scroll', function() {
+            const pubSection = document.querySelector('.publicidad-section');
+            if (pubSection) {
+                let offset = window.pageYOffset - pubSection.offsetTop;
+                pubSection.style.backgroundPositionY = `${offset * 0.5}px`;
+            }
+        });
+
+        // ===============================
+        // 📌 Menú Hamburguesa
+        // ===============================
+        const hamburger = document.getElementById("hamburger");
+        const navMenu = document.getElementById("menu");
+
+        hamburger.addEventListener("click", () => {
+            navMenu.classList.toggle("show");
+            hamburger.classList.toggle("active");
+        });
+
+        // ===============================
+        // 📌 Marcar enlace activo según página
+        // ===============================
+        const enlaces = document.querySelectorAll("nav a");
+        const currentPage = window.location.pathname.split("/").pop();
+
+        enlaces.forEach((enlace) => {
+            if (enlace.getAttribute("href") === currentPage) {
+                enlace.classList.add("active");
+            }
+        });
+    </script>
+
+
+
+</body>
+
+</html>

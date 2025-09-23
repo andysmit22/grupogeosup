@@ -1,0 +1,301 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f8f9fa;
+    color: #333;
+}
+
+
+/* ================= Sección de Imágenes ================= */
+
+.proyectos_proyec {
+    padding: 60px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #a09e9b, #211104);
+}
+
+.titulo_proyec {
+    font-size: 2.5rem;
+    color: #0bd028;
+    margin-bottom: 20px;
+}
+
+.iconos_proyec {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    font-size: 2rem;
+    color: #ff6f00;
+    margin-bottom: 40px;
+}
+
+.iconos_proyec i {
+    transition: transform 0.3s, color 0.3s;
+}
+
+.iconos_proyec i:hover {
+    transform: scale(1.2);
+    color: #2e7d32;
+}
+
+.galeria_proyec {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    padding: 0 10px;
+}
+
+.card_proyec {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.card_proyec:hover {
+    transform: translateY(-5px);
+}
+
+.card_proyec img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+.card_proyec h3 {
+    margin: 15px 0 5px;
+    color: #2e7d32;
+}
+
+.card_proyec p {
+    margin: 0 15px 20px;
+    color: #666;
+    font-size: 0.95rem;
+}
+
+
+/* Modal Imágenes */
+
+.modal_proyec {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    padding-top: 60px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal_img_proyec {
+    max-width: 90%;
+    max-height: 80vh;
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+}
+
+.cerrar_proyec {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    font-size: 2rem;
+    color: #fff;
+    cursor: pointer;
+}
+
+.botones_modal_proyec {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.botones_modal_proyec a {
+    padding: 10px 20px;
+    background: #2e7d32;
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: background 0.3s;
+}
+
+.botones_modal_proyec a:hover {
+    background: #ff6f00;
+}
+
+
+/* ================= Sección de PDFs ================= */
+
+.proyectos_pdf_proyec {
+    padding: 60px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #fff8f2, #e6f7ec);
+}
+
+.galeria_pdf_proyec {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 0 10px;
+}
+
+.card_pdf_proyec {
+    background: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.card_pdf_proyec:hover {
+    transform: translateY(-5px);
+}
+
+.card_pdf_proyec i {
+    font-size: 3rem;
+    color: #ff6f00;
+    margin-bottom: 15px;
+}
+
+.card_pdf_proyec h3 {
+    color: #2e7d32;
+    margin-bottom: 10px;
+}
+
+.card_pdf_proyec p {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.card_pdf_proyec button {
+    padding: 10px 18px;
+    background: #2e7d32;
+    border: none;
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.card_pdf_proyec button:hover {
+    background: #ff6f00;
+}
+
+
+/* Modal PDF */
+
+.modal_pdf_proyec {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.modal_pdf_frame {
+    width: 90%;
+    height: 80vh;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.modal_pdf_proyec .cerrar_proyec {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    font-size: 2rem;
+    color: #fff;
+    cursor: pointer;
+}
+
+
+/* ================= Responsivo ================= */
+
+@media (max-width: 600px) {
+    .titulo_proyec {
+        font-size: 2rem;
+    }
+    .iconos_proyec {
+        gap: 15px;
+        font-size: 1.5rem;
+    }
+}
+
+.social-floating {
+    position: fixed;
+    right: 20px;
+    bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    z-index: 1000;
+}
+
+
+/* Ícono flotante */
+
+.social-icon {
+    position: relative;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: rgb(13, 233, 17);
+    /* fondo circular */
+    overflow: visible;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+
+/* Imagen dentro del círculo */
+
+.social-icon img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+    z-index: 1;
+    pointer-events: none;
+}
+
+
+/* Halo / degradado debajo */
+
+.social-icon::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    height: 15px;
+    background: radial-gradient(ellipse at center, rgba(225, 94, 7, 0.76) 0%, rgba(225, 19, 19, 0.541) 80%);
+    border-radius: 50%;
+    z-index: 0;
+    filter: blur(10px);
+    transition: all 0.3s;
+}
+
+
+/* Hover efecto */
+
+.social-icon:hover {
+    transform: translateY(-5px) rotate(10deg);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+}

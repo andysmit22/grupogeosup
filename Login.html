@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuestros Proyectos</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #000;
+      color: #fff;
+      text-align: center;
+    }
+
+    h1 {
+      margin-top: 40px;
+    }
+
+    p {
+      margin-bottom: 40px;
+      color: #ccc;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      position: relative;
+      width: 400px;
+      height: 350px;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: 0.3s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-size: cover;
+      background-position: center;
+      cursor: pointer;
+      text-decoration: none;
+      color: #fff;
+    }
+
+    .card:hover {
+      filter: brightness(1.2);
+    }
+
+    /* Título principal */
+    .card h2 {
+      z-index: 2;
+      position: relative;
+      font-size: 26px;
+      font-weight: bold;
+      transition: opacity 0.5s ease;
+    }
+
+    .card:hover h2 {
+      opacity: 0;
+    }
+
+    /* Texto oculto que aparece */
+    .overlay {
+      position: absolute;
+      bottom: -100%;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.85);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: left;
+      padding: 25px;
+      box-sizing: border-box;
+      transition: bottom 0.5s ease;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .card:hover .overlay {
+      bottom: 0;
+    }
+
+    /* Ajustar la lista dentro */
+    .overlay p {
+      margin: 0;
+      white-space: pre-line; /* Respeta saltos de línea */
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Nuestros Proyectos</h1>
+  <p>Desarrollamos activamente varios proyectos criptográficos en diferentes campos.</p>
+
+  <div class="container">
+    <!-- Proyecto 1 -->
+    <a href="https://cryptodiffer.com" target="_blank" class="card" style="background-image: url('https://via.placeholder.com/400x350/0f2f25/fff?text=cryptodiffer');">
+      <h2>cryptodiffer</h2>
+      <div class="overlay">
+        <p>
+👉 Estudios Topográficos  
+
+👉 Estudio de Mecánica de Suelos, Canteras y Concreto.  
+
+👉 Elaboración de informes, Fichas y Expedientes Técnicos  
+
+👉 Presupuestos y metrados: estimación de costos y tiempos.  
+
+👉 Supervisión y control: Seguimiento técnico para garantizar que la obra se ejecute con calidad en el tiempo establecido, según normativa vigente.
+        </p>
+      </div>
+    </a>
+
+    <!-- Proyecto 2 -->
+    <a href="https://tsecrypto.com" target="_blank" class="card" style="background-image: url('https://via.placeholder.com/400x350/b5442e/fff?text=ЦеКрипто');">
+      <h2>ЦеКрипто</h2>
+      <div class="overlay">
+        <p>ЦеКрипто es una guía única gratuita del espacio criptográfico para los ucranianos.</p>
+      </div>
+    </a>
+
+    <!-- Proyecto 3 -->
+    <a href="https://orioleinsights.com" target="_blank" class="card" style="background-image: url('https://via.placeholder.com/400x350/3a2d0f/fff?text=Oriole+Insights');">
+      <h2>ORIOLE insights</h2>
+      <div class="overlay">
+        <p>Oriole Insights: Datos y análisis profundos del ecosistema blockchain.</p>
+      </div>
+    </a>
+  </div>
+
+</body>
+</html>

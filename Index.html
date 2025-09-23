@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grupo Geosup</title>
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Fuentes modernas -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Tus estilos -->
+    <link rel="stylesheet" href="style_redes_sociales.css">
+    <!--<link rel="stylesheet" href="styles.css">-->
+    <link rel="stylesheet" href="Styles.css">
+    <script src="script.js" defer></script>
+</head>
+<style>    
+    
+    .container {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      position: relative;
+      width: 400px;
+      height: 450px;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: 0.3s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-size: cover;
+      background-position: center;
+      cursor: pointer;
+      text-decoration: none;
+      color: #fff;
+    }
+
+    .card:hover {
+      filter: brightness(1.2);
+    }
+
+    /* Título principal */
+    .card h2 {
+      z-index: 2;
+      position: relative;
+      font-size: 26px;
+      font-weight: bold;
+      transition: opacity 0.5s ease;
+    }
+
+    .card:hover h2 {
+      opacity: 0;
+    }
+
+    /* Texto oculto que aparece */
+    .overlay {
+      position: absolute;
+      bottom: -100%;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(2, 28, 11, 0.85);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: left;
+      padding: 25px;
+      box-sizing: border-box;
+      transition: bottom 0.5s ease;
+      font-size: 20px;
+      line-height: 1.6;
+    }
+
+    .card:hover .overlay {
+      bottom: 0;
+    }
+
+    /* Ajustar la lista dentro */
+    .overlay p {
+      margin: 0;
+      white-space: pre-line; /* Respeta saltos de línea */
+    }
+    </style>
+
+<body>
+
+    <a class="icon"></a>
+    <!--======================== Iconos flotantes ===========================-->
+    <div class="social-floating">
+        <a href="https://www.facebook.com/share/1688y4Cxyn/" target="_blank" class="social-icon">
+            <img src="imagenes/icons8-facebook-48.png" alt="Facebook">
+        </a>
+        <a href="https://www.tiktok.com/@grupogeosup?_t=ZS-8zSj7WqwrlR&_r=1" target="_blank" class="social-icon">
+            <img src="imagenes/icons8-tik-tok-48.png" alt="TikTok">
+        </a>
+        <a href="https://wa.me/994814450" target="_blank" class="social-icon">
+            <img src="imagenes/icons8-whatsapp-48.png" alt="WhatsApp">
+        </a>
+    </div>
+    <!--======================== FIN Iconos flotantes ===========================-->
+
+    <!--======================== HEADER ===========================-->
+    <header>
+        <div class="logo" >
+            <img src="./imagenes/logo geosup1a.jpg" alt="Logo">
+        </div>
+
+        <nav id="menu">
+            <a href="index.html">Inicio</a>
+            <a href="Te_ofrecemos.html">Te Ofrecemos</a>
+            <a href="Proyectos.html">Proyectos</a>
+            <a href="Nosotros.html">Nosotros</a>
+            <a href="Convenios.html">Convenios</a>
+            <a href="Contactos.html">Contactos</a>
+            <a href="#login" class="btn-login">Iniciar Sesión</a>
+        </nav>
+
+        <!-- ICONO HAMBURGUESA -->
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+    <!--======================== FIN HEADER ===========================-->
+
+    <!--======================== PORTADA PRINCIPAL ===========================-->
+    <main class="hero-section" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <!--<span>CONTRUCTORA</span>-->
+                <span class="verde">GRUPO GEOSUP</span>
+
+            </h1>
+            <h4 class="sub_titulo1">LABORATORIO DE SUELOS Y PAVIMENTOS</h4>
+            <p class="hero-desc">
+                En Grupo Geosup ofrecemos servicios especializados de ingeniería civil y estudios de suelos, brindando análisis detallados y soluciones técnicas 
+                confiables para garantizar la seguridad, estabilidad y eficiencia de cada proyecto de construcción e infraestructura.
+            </p>
+            <button class="hero-btn" onclick="window.location.href='Te_ofrecemos.html'">Quiero saber más</button>
+      
+
+        </button></div>
+          
+        <div class="hero-image">
+            <img src="imagenes/logo geosup1a.jpg" alt="Logo Geosup"><br>           
+        </div>
+    </main>
+    <!--======================== FIN PORTADA PRINCIPAL ===========================-->
+
+
+
+<section>    
+  <h2 class="info_title">TE OFRECEMOS </h2>
+  <p style="font-size: 20px;">Bienvenidos a GRUPO GEOSUP, empresa especializada en brindar soluciones geotécnicas y de ingeniería adaptadas a las realidades del Perú.</p>  <br>
+ <div class="container">
+    <!-- Proyecto 1 -->
+    <a href="" target="_blank" class="card" style="background-image: url('imagenes/fondo3_.jpg');">
+      <h2>SERVICIOS DE <br> CONSULTORÍA</h2>
+      <div class="overlay">
+        <p>
+👉 Estudios Topográficos  
+👉 Estudio de Mecánica de Suelos, Canteras y Concreto. 
+👉 Elaboración de informes, Fichas y Expedientes Técnicos 
+👉 Presupuestos y metrados: estimación de costos y tiempos.
+👉 Supervisión y control: Seguimiento técnico para garantizar que la obra se ejecute con calidad en el tiempo establecido, según normativa vigente.
+        </p>
+      </div>
+    </a>
+
+    <!-- Proyecto 2 -->
+    <a href="https://tsecrypto.com" target="_blank" class="card" style="background-image: url('imagenes/fondo2_1.jpg');">
+      <h2>SERVICIOS DE <br> EJECUCIÓN</h2>
+      <div class="overlay">
+        <p>👉Construcción de obras: edificaciones, carreteras, puentes, obras hidráulicas, saneamiento, etc.
+            👉Gestión de recursos: mano de obra, maquinaria, materiales.
+👉Dirección de obra: control del cronograma, costos, seguridad y calidad.
+👉Entrega final: puesta en funcionamiento de la infraestructura</p>
+      </div>
+    </a>
+
+    <!-- Proyecto 3 -->
+    <a href="https://orioleinsights.com" target="_blank" class="card" style="background-image: url('imagenes/fondo2_.jpg');">
+      <h2>OTROS SERVICIOS</h2>
+      <div class="overlay">
+        <p>                      👉Otros Servicios Técnicos: topografía, estudios de suelos, presupuestos y metrados,
+consultoría ambiental, gestión documental.
+
+👉Otros Servicios de Obra: supervisión de obras, mantenimiento y rehabilitación,
+ampliaciones y reforzamientos, gestión de proyectos.</p>
+      </div>
+    </a>
+  </div>
+</section>
+
+
+    <!-- ============================== FIN SECCION NOSOTROS  =============================== -->
+
+    <!-- ============================== SECCIÓN PUBLICIDAD  =============================== -->
+    <section class="publicidad-section">
+        <div class="publicidad-overlay"></div>
+        <div class="publicidad-content">
+            <div class="publicidad-info">
+                <h2 class="publicidad-title">¡Impulsa tu proyecto con Ingeniería de Calidad!</h2>
+                <p class="publicidad-desc">
+                    Ofrecemos estudios de suelos, diseño estructural, supervisión de obras y asesoría técnica. Soluciones confiables para tu construcción.
+                </p>
+                <ul class="publicidad-list">
+                    <li>Estudios de Mecánica de Suelos, Canteras y Tecnología Concreto</li>
+                    <li>Fichas, Perfiles y Expedientes Técnicos </li>
+                    <li>Supervisión de Obras</li>
+                    <li>Obras públicas y Privadas</li>
+                    <li>Lotizaciones e Independizaciones</li>
+                    <li>Licencias de Construcción</li>
+                    <li>Saneamiento Fisico legal de Predios</li>
+                    <li>Sub divición de Predios</li>
+                    <li>Levantamientos Topográficos en General</li>
+
+                </ul>
+
+                <a href="Contactos.html" class="publicidad-btn">Solicita tu cotización</a>
+            </div>
+            <div class="publicidad-fotos">
+                <img src="imagenes/Foto_Geosup_Concreto.png" alt="Ingeniería 1">
+                <img src="imagenes/Foto_Geosup_estudio2.jpg.jpeg" alt="Ingeniería 2">
+                <img src="imagenes/Foto_Geosup_estudio1.jpeg" alt="Ingeniería 3">
+                <img src="imagenes/Foto_Geosup_Estudio_medida.jpg.jpeg" alt="Ingeniería4">
+        </div>
+    </section>
+    <!-- ============================== FIN SECCIÓN PUBLICIDAD  =============================== -->
+
+    <!-- ==============================   SECCIÓN PROYECTOS  ============================== -->
+
+    <section class="proyectos">
+
+        <div class="card" style="background-image: url('imagenes/Foto_Geosup_escabadora.jpg.jpeg');">
+            <div class="card-content">
+                <h3>EXCAVACION DE CALICATAS PARA HABILITACION URBANA</h3>
+                <p>_________</p>
+            </div>
+        </div>
+
+        <div class="card" style="background-image: url('imagenes/Foto_Geosup_Rodillo.jpeg');">
+            <div class="card-content">
+                <h3></h3>
+                <p></p>
+            </div>
+        </div>
+        
+        <div class="card" style="background-image: url('imagenes/Foto_Geosup_estudio1.jpeg');">
+            <div class="card-content">
+                <h3>ENSAYO DE DENSIDAD DE CAMPO</h3>
+                <p>__________</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================  FIN SECCIÓN PROYECTOS  ============================== -->
+
+    <!-- ==============================  INICIO DE TESTIMONIO  ============================== -->
+    <section class="testimonio">
+        <div class="overlay"></div>
+        <div class="testimonio-content">
+            <img src="imagenes/icono_ingeniero.jpg" alt="Foto persona" class="testimonio-img">
+
+            <h3 class="testimonio-nombre">GRUPO GEOSUP</h3>
+            <p class="testimonio-cargo">Trabajamos con herramientas modernas y software especializado, asegurando resultados de alta calidad,
+                 confiabilidad y precisión en cada estudio que realizamos.</p>
+
+            <div class="testimonio-estrellas">
+                <img class="estrella1" src="imagenes/estrellas.png" alt="">
+            </div>
+
+            <blockquote class="testimonio-texto">
+                <span class="comilla">“</span> Calidad, precisión e innovación en cada proyecto.<span class="comilla">”</span>
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- ==============================  FIN DE TESTIMONIO  ============================== -->
+
+
+<!--<section class="about-section">
+  
+  <div class="about-left">
+    <h2>GCAQ INGENIEROS CIVILES</h2>
+    <p>
+      Somos una empresa de ingeniería con más de 57 años de experiencia,
+      con más de 14,000 proyectos realizados en diferentes partes del Perú.
+    </p>
+    <p>
+      Nuestro trabajo está basado en la tecnología e innovación constante,
+      lo cual nos permite permanecer como líderes en nuestro rubro.
+    </p>
+    <p>
+      Nuestra amplia experiencia por todo el Perú nos permite cumplir con
+      los requerimientos y necesidades de nuestros clientes y sus proyectos.
+    </p>
+    <button class="btn-orange">LEER MÁS</button>
+  </div>
+
+  <div class="about-right">
+    <h2>TRAYECTORIA DE GCAQ INGENIEROS CIVILES</h2>
+    <p>
+      GCAQ ingenieros a lo largo de su experiencia profesional ha realizado el desarrollo estructural de los proyectos más importantes del Perú, incorporando nuevos servicios adaptados a la demanda actual de la construcción y del crecimiento de nuestro país.
+    </p>
+    <p>
+    </p>
+    <button class="btn-orange">BROCHURE PDF</button>
+   
+  </div>
+</section>-->
+    <!-- ============================== SECCIÓN CONVENIOS ============================== -->
+    <section id="convenios">
+        <h2 class="info_title">Convenios</h2>
+        <p>Se parte de geosup y comparte con nosotros </p> <br>
+        <div class="convenios">
+            <img src="./imagenes/fotogeosup.jpg" alt="Convenio 1">
+        </div>
+    </section>
+
+    <!-- ==============================  FOOTER  ============================== -->
+    <footer id="contacto">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3 class="title_footer">Contacto</h3>
+                <ul>
+                    <li>📍 Dirección: Calle Chachapoyas Cuadra 1 - Chachapoyas - Amazonas</li>
+                    <li>📞 Teléfono: +51 994 814 450</li>
+                    <li>✉️ Email: grupogeosup2023@gmail.com</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Enlaces rápidos</h3>
+                <ul>
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="Nosotros.html">Nosotros</a></li>
+                    <li><a href="Proyectos.html">Proyectos</a></li>
+                    <li><a href="Novedades.html">Novedades</a></li>
+                    <li><a href="convenios.html">Convenios</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Síguenos</h3>
+                <ul>
+                    <li><a href="https://www.facebook.com/share/1688y4Cxyn/">Facebook</a></li>
+                    <li><a href="https://wa.me/965470491">WhatsApp</a></li>
+                    <li><a href="https://www.tiktok.com/@grupogeosup?_t=ZS-8zSj7WqwrlR&_r=1">TikTok</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section mapa">
+                <h3>Ubicación</h3>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m8!1m3!1d214.96520288269997!2d-77.86512978070446!3d-6.236711331288462!3m2!1i1024!2i768!4f13.1!4m6!3e6!4m0!4m3!3m2!1d-6.236769990643579!2d-77.86505601995398!5e1!3m2!1ses!2spe!4v1757967593054!5m2!1ses!2spe"
+                    width="250" height="180" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+           
+                </div>
+        </div>
+        <p class="copy">&copy; 2025 Grupo Geosup - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+
+</html>

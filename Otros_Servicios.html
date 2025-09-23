@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyectos y Casos</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 90%;
+      max-width: 1200px;
+      background: #ffffff;
+      padding: 40px;
+      border-radius: 16px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .text-content {
+      flex: 1;
+      max-width: 450px;
+    }
+
+    .text-content h1 {
+      font-size: 2.5rem;
+      color: #222;
+      margin-bottom: 20px;
+    }
+
+    .text-content p {
+      text-align: justify;
+      font-size: 1.1rem;
+      color: #444;
+      margin-bottom: 25px;
+    }
+
+    .text-content button {
+      background: #fff;
+      border: 2px solid #000;
+      padding: 12px 28px;
+      font-size: 1rem;
+      cursor: pointer;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .text-content button:hover {
+      background: #000;
+      color: #fff;
+    }
+
+    .image-box {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .image-box img {
+      width: 100%;
+      max-width: 400px;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 12px; /* si no quieres bordes redondeados cámbialo a 0 */
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        text-align: center;
+      }
+      .text-content {
+        max-width: 100%;
+        margin-bottom: 30px;
+      }
+      .image-box img {
+        width: 90%;
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    
+    <div class="text-content">
+      <h1>SERVICIOS DE CONSULTORÍA</h1>
+      <p>Planificación arquitectónica y estructural con innovación tecnológica.</p>
+                        <p>👉Otros Servicios Técnicos: topografía, estudios de suelos, presupuestos y metrados, <br>consultoría ambiental, gestión documental.</p>
+                        <p>👉Otros Servicios de Obra: supervisión de obras, mantenimiento y rehabilitación, <br>ampliaciones y reforzamientos, gestión de proyectos.</p>
+
+          <h4></h4>
+      <button onclick="window.location.href='proyectos.html'">
+        Ver Más</button>
+
+    </div>
+    <div class="image-box">
+      <img src="imagenes/Foto_Geosup_Rodillo.jpeg" alt="Proyecto BRASS">
+    </div>
+    
+  </div>
+  
+</body>
+</html>
